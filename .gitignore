@@ -1,0 +1,27 @@
+﻿# ============================================================
+#  .gitignore
+#  排除所有通过 git clone 拉取的子仓库源码
+#  只保留 clone-source.bat 和项目说明文档
+# ============================================================
+
+# 排除所有克隆的仓库目录
+ponytail/
+open-notebook/
+freeCodeCamp/
+last30days-skill/
+SkillSpector/
+pm-skills/
+Agent-Reach/
+iptv/
+headroom/
+container/
+agent-skills/
+
+# 如果后续添加更多克隆仓库，直接在下面加一行目录名即可
+# 例如:
+# another-repo/
+# yet-another-repo/
+
+# 保留说明文件
+!clone-source.bat
+!*.md
